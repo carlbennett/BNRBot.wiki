@@ -8,3 +8,8 @@
 3. Change the product to 'Telnet' (CHAT)
 4. Tick the 'Init 6 Protocol' checkbox
 5. Reconnect the profile
+
+### Text encoding
+Currently Init6 does not support UTF-8 encoding, so to be compatible, it's recommended to disable UTF-8 encoding for the profile connecting to Init6.
+
+Note that the `//lenny` and `//shrug` commands do not display well without UTF-8.
