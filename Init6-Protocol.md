@@ -1,5 +1,5 @@
 ## Summary
-[Init6](http://wserv.org/) is a chat protocol designed for warring. It has its roots in the [Classic Battle.net](http://classic.battle.net/) community.
+[Init6](http://wserv.org/) is a chat protocol designed for warring. It has its roots in the [Classic Battle.net&trade;](http://classic.battle.net/) community.
 
 ### Connecting to Init6
 Ensure you are running at least [BNRBot v2.8.0.52](https://github.com/carlbennett/BNRBot/releases), Init6 is not supported below this version.
