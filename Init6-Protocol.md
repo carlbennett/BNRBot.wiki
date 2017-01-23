@@ -12,4 +12,8 @@
 ### Text encoding
 Currently Init6 does not support UTF-8 encoding, so to be compatible, it's recommended to disable UTF-8 encoding for the profile connecting to Init6.
 
+1. Open the configuration window (Hotkey: F3)
+2. Select the profile that connects to Init6
+3. Untick 'Enable UTF-8' in the series of checkboxes at the bottom
+
 Note that the `//lenny` and `//shrug` commands do not display well without UTF-8.
