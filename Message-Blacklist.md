@@ -11,7 +11,7 @@ There are two types of pattern matching. You can change the type by right-clicki
 Use this when you have an exact word, phrase, or sentence you wish for the bot to hide. Common scenarios are when a user has an idle message in the channel that doesn't change frequently.
 
 #### Regex matches
-These are PCRE-flavored regular expression matches. This is a bit more advanced but is super powerful for hiding messages that change slightly frequently, such as bot's idle uptimes or variating idle messages.
+These are **PCRE**-flavored regular expression matches. This is a bit more advanced but is super powerful for hiding messages that change slightly frequently, such as bot's idle uptimes or variating idle messages.
 
 Note that it is not necessary to use `/` prefix or suffix in the pattern, and in fact, you shouldn't. The website [Regex Pal](http://www.regexpal.com/) is an excellent resource for testing a regex pattern against a message the bot might receive.
 
