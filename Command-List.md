@@ -13,8 +13,8 @@ The following commands can be used within any bot profile.
 | //lenny \[message]                    | Types \[message] ( ͡° ͜ʖ ͡°) to the chat. |
 | //ping \[username]                    | Pings \[username] or yourself if \[username] omitted. |
 | //pingme                              | Pings yourself. |
-| //profile \[username] [GAME]          | Opens a profile dialog for you or \[username]. |
-| //proxy &lt;server[:port]|on|off&gt;  | Sets the proxy host and/or toggles proxy use. |
+| //profile \[username] \[GAME]         | Opens a profile dialog for you or \[username]. |
+| //proxy &lt;server\[:port]|on|off&gt; | Sets the proxy host and/or toggles proxy use. |
 | //pvpgn \[text]                       | Sends //\[text] to Battle.net. |
 | //reconnect                           | Reconnects this profile to Battle.net. (Hotkey: F1) |
 | //rejoin                              | Forces you out of then back into the current channel. |
