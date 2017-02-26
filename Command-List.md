@@ -18,7 +18,7 @@ The following commands can be used within any bot profile.
 | //pvpgn \[text]                         | Sends //\[text] to Battle.net. |
 | //reconnect                             | Reconnects this profile to Battle.net. (Hotkey: F1) |
 | //rejoin                                | Forces you out of then back into the current channel. |
-| //shrug \[message]                      | Types \[message] ¯\\_(ツ)_/¯ to the chat. |
+| //shrug \[message]                      | Types \[message] ¯\\\_(ツ)\_/¯ to the chat. |
 | //time                                  | Announces your system's time to the channel. |
 | //update                                | Checks to see if there are updates to the bot. |
 | //uptime                                | Announces the uptime of your system, bot, and connection. |
