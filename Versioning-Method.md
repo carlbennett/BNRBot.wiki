@@ -10,7 +10,7 @@ BNRBot versions are akin to [semantic versioning](http://semver.org/) 2.0.0, tha
 
 BNRBot follows this formatting, but with the following similar rules instead:
 
-1. MAJOR version when a complete rewrite of the bot has occurred, core functionality irreversibly altered,
+1. MAJOR version when a complete rewrite has been done or core functionality is irreversibly altered,
 2. MINOR version when a feature is added or removed,
 3. PATCH version when making backwards-compatible bug fixes,
 4. BUILD number.
